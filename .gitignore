@@ -1,0 +1,7 @@
+/node_modules
+/vendor
+/.env
+/public/hot
+/public/storage
+/storage/*.key
+.DS_Store
